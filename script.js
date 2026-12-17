@@ -1396,7 +1396,7 @@ function renderResult(role) {
       <div class="risk-meter" aria-hidden="true"><div class="risk-marker" style="--risk-position: ${marker}"></div></div>
       <div><h3>Tasks likely to change first</h3><ul class="result-list">${role.change.map((item) => `<li>${item}</li>`).join("")}</ul></div>
       <div><h3>Moves that make you safer</h3><ul class="result-list">${role.safer.map((item) => `<li>${item}</li>`).join("")}</ul></div>
-      <div class="result-actions"><a href="/${role.guide || "jobs/"}">Read the full guide</a><a class="secondary" href="#newsletter">Track this role</a></div>
+      <div class="result-actions"><a href="/${role.guide || "jobs/"}">Read the full guide</a><a class="secondary" href="/is-my-job-safe-from-ai-task-check/">Check a week of your work</a><a class="secondary" href="#newsletter">Track this role</a></div>
       ${worksheetBlock}
     </article>`;
 }
